@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kwiz Avond · Vragen insturen</title>
-<meta name="description" content="Bedenk vragen voor de Kwiz Avond van je familie of vrienden en stuur ze naar de quizmaster.">
+<meta name="description" content="Bedenk vragen voor de Kwiz Avond van je familie of vrienden en stuur ze naar de kwizmaster.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#08060f">
 <link rel="icon" type="image/png" href="logo-z.png">
@@ -54,9 +54,9 @@ textarea{min-height:76px;resize:vertical}
     <section id="geen" hidden style="padding:0;border:0">
       <p class="eyebrow">Vragen insturen</p>
       <h1>Bedenk zelf <span class="g">vragen</span></h1>
-      <p class="lead">Hier kun je vragen bedenken voor de Kwiz Avond van je familie of vrienden. Daarvoor heb je een uitnodiging nodig van de quizmaster.</p>
+      <p class="lead">Hier kun je vragen bedenken voor de Kwiz Avond van je familie of vrienden. Daarvoor heb je een uitnodiging nodig van de kwizmaster.</p>
       <div class="box">
-        <p><b>Ben je de quizmaster?</b> Open in de app Kwiz Avond <i>Eigen vragen</i> en tik op <i>Familie laten meedoen</i>. Je krijgt een link die je in de familie-app zet.</p>
+        <p><b>Ben je de kwizmaster?</b> Open in de app Kwiz Avond <i>Eigen vragen</i> en tik op <i>Familie laten meedoen</i>. Je krijgt een link die je in de familie-app zet.</p>
         <p style="margin:0"><b>Kreeg je een link?</b> Open dan precies die link, dan kun je meteen beginnen.</p>
       </div>
     </section>
@@ -65,7 +65,7 @@ textarea{min-height:76px;resize:vertical}
     <section id="maak" hidden style="padding:0;border:0">
       <p class="eyebrow">Vragen insturen</p>
       <h1>Vragen voor <span class="g" id="setnaam"></span></h1>
-      <p class="lead">Bedenk vragen over de familie, over vroeger of over wat jullie samen meemaakten. De quizmaster stelt ze tijdens de Kwiz Avond.</p>
+      <p class="lead">Bedenk vragen over de familie, over vroeger of over wat jullie samen meemaakten. De kwizmaster stelt ze tijdens de Kwiz Avond.</p>
 
       <div class="box">
         <label for="naam">Je naam <small>(zien de spelers bij jouw vragen)</small></label>
@@ -95,13 +95,13 @@ textarea{min-height:76px;resize:vertical}
       <ul class="list" id="lijst"></ul>
 
       <div id="stuurbox" hidden>
-        <button class="btn btn-store" id="stuur" type="button">📨 Stuur naar de quizmaster</button>
+        <button class="btn btn-store" id="stuur" type="button">📨 Stuur naar de kwizmaster</button>
         <p class="small" style="margin-top:10px">Je stuurt een link, bijvoorbeeld via WhatsApp. De vragen zitten in die link zelf en komen nergens anders terecht. Ze blijven ook op deze telefoon staan, dus je kunt later meer toevoegen en opnieuw sturen.</p>
-        <p class="ok" id="gekopieerd" hidden>De link is gekopieerd. Plak hem in een bericht aan de quizmaster.</p>
+        <p class="ok" id="gekopieerd" hidden>De link is gekopieerd. Plak hem in een bericht aan de kwizmaster.</p>
       </div>
     </section>
 
-    <!-- Ontvangen (bij de quizmaster) -->
+    <!-- Ontvangen (bij de kwizmaster) -->
     <section id="ontvang" hidden style="padding:0;border:0">
       <p class="eyebrow">Vragen ontvangen</p>
       <h1><span class="g" id="van"></span> stuurt <span id="aantal"></span></h1>
@@ -180,7 +180,7 @@ function maak(set, code){
     e.preventDefault();
     const q = ['vraag', 'goed', 'fout1', 'fout2', 'fout3', 'weetje'].map(id => clean($(id).value));
     let err = check(q);
-    if (!err && qs.length >= MAX) err = `Er kunnen ${MAX} vragen per keer. Stuur deze eerst naar de quizmaster.`;
+    if (!err && qs.length >= MAX) err = `Er kunnen ${MAX} vragen per keer. Stuur deze eerst naar de kwizmaster.`;
     if (!err && qs.some(o => o[0].toLowerCase() === q[0].toLowerCase())) err = 'Deze vraag staat er al bij.';
     $('fout').textContent = err;
     if (err) return;
