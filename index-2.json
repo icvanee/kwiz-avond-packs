@@ -63,13 +63,13 @@
   },
   {
    "id": "kerst-1",
-   "version": 1,
+   "version": 2,
    "title": "Kerst: 88 kerstvragen en kerstmeezingers",
    "file": "kerst-1.kwz",
    "minApp": 1,
    "questions": 88,
    "songs": 39,
-   "sha256": "8d20092f97be54304801e14ec039784d8e444199ac2365b957424405da81899b"
+   "sha256": "9b8eb6470c4b5403f6ecf419d568b6e71e84c04a170d61309fd1e2f43cab7874"
   },
   {
    "id": "koningsdag-1",
@@ -120,6 +120,16 @@
    "questions": 0,
    "songs": 29,
    "sha256": "b3cb525de4d6a67e111a1b1150d232595b933bf981166db5043f328a56d0fa66"
+  },
+  {
+   "id": "oudejaarsavond-1",
+   "version": 1,
+   "title": "Oudejaarsavond: 31 december in weetjes",
+   "file": "oudejaarsavond-1.kwz",
+   "minApp": 1,
+   "questions": 56,
+   "songs": 0,
+   "sha256": "333d6cbc0ec18ccf74e4ca871e396a0bacaf964f02bd3a0218ae870e94bf3e8c"
   },
   {
    "id": "oudennieuw-1",
